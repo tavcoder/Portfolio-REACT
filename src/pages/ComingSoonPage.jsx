@@ -1,4 +1,5 @@
-    export function ComingSoonPage() {
+/*ComingSoonPage.jsx*/
+export default function ComingSoonPage() {
     return (
         <div className="coming-soon-page">
             <h1>Coming Soon</h1>

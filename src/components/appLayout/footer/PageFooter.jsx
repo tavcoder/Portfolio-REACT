@@ -1,3 +1,4 @@
+/*PageFooter.jsx*/
 import "./PageFooter.css"
 export function PageFooter() {
     return (

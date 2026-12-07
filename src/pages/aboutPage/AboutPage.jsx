@@ -1,4 +1,5 @@
-        export function AboutPage() {
+/*AboutPage.jsx*/
+export default function AboutPage() {
     return (
         <div className="about-page">
             <h1>About Me</h1>

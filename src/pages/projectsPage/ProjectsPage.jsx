@@ -1,4 +1,5 @@
-export function ProjectsPage() {
+/*ProjectsPage.jsx*/
+export default function ProjectsPage() {
     return (
         <div className="projects-page">
             <h1>My Projects</h1>

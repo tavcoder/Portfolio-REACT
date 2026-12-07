@@ -1,8 +1,8 @@
 /*app.jsx*/
 import { Suspense, lazy } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router'
+import { BrowserRouter, Routes, Route , Navigate} from 'react-router'
 import { LoadingFallback } from './components/ui/feedback/LoadingFallback.jsx'
-import { Layout } from './components/routing/Layout.jsx'
+import { AppLayout } from './components/appLayout/AppLayout.jsx'
 import './App.css'
 
 // Lazy load de páginas que usan Layout
@@ -20,7 +20,8 @@ function App() {
     <BrowserRouter>
       <Suspense fallback={<LoadingFallback />}>
         <Routes>
-          <Route element={<Layout />}>
+          <Route index element={<Navigate to="/home" replace />} />
+          <Route element={<AppLayout />}>
             <Route path="/home" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/projects" element={<ProjectsPage />} />

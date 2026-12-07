@@ -1,4 +1,5 @@
-export function StudiesPage() {
+/*StudiesPage.jsx*/
+export default function StudiesPage() {
     return (
         <div className="studies-page">
             <h1>My Studies</h1>

@@ -1,0 +1,21 @@
+.layout__body {
+    display: block;
+    flex: 1;
+}
+
+.layout__main {
+    min-width: 0;
+}
+
+@media (min-width: 1024px) {
+    .layout__body {
+        display: flex;
+        gap: var(--space-5);
+        align-items: start;
+    }
+
+    .layout__main {
+        flex: 1;
+        padding-bottom: 0;
+    }
+}
