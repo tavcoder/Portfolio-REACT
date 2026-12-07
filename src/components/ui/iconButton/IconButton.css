@@ -1,0 +1,102 @@
+/*IconButton.css*/
+.btn-icon__wrapper {
+    position: relative;
+    display: inline-flex;
+}
+
+
+.btn-icon {
+    position: relative;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: var(--fs-xs);
+    transition: var(--transition-base);
+}
+
+
+.btn-icon:hover:not(:disabled) {
+    background: var(--color-secondary);
+    color: var(--color-text-on-secondary);
+}
+
+.btn-icon--column {
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.btn-icon--outlined {
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-full);
+}
+
+.btn-icon--ghost {
+    color: var(--color-text-muted);
+
+}
+
+.btn-icon--ghost:hover:not(:disabled) {
+    background: var(--color-secondary);
+}
+
+.btn-icon--active {
+    color: var(--color-primary);
+}
+
+.btn-icon--counter {
+    width: 8ch;
+}
+
+.btn-icon--counter .btn-icon__text {
+    font-variant-numeric: tabular-nums;
+}
+
+.btn-icon__text {
+    display: inline-flex;
+
+}
+
+.btn-icon__text--responsive-hidden {
+    display: inline-flex;
+}
+
+@media (max-width: 767px) {
+    .btn-icon__text--responsive-hidden {
+        display: none;
+    }
+}
+
+.btn-icon__badge {
+    position: absolute;
+    top: var(--space-1);
+    right: var(--space-1);
+    width: var(--space-2);
+    height: var(--space-2);
+    border-radius: var(--radius-full);
+    background-color: var(--color-primary);
+    border: 2px solid var(--white);
+}
+
+@keyframes icon-pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.3);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn-icon__icon--pulse {
+    animation: icon-pulse 0.3s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-icon__icon--pulse {
+        animation: none;
+    }
+}

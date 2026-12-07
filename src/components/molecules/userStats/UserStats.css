@@ -1,0 +1,47 @@
+/*UserStats.css*/
+.user-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--color-border-strong);
+    padding: var(--space-4) var(--space-2);
+    margin: 0;
+    list-style: none;
+}
+
+
+.user-stats__cell {
+    display: flex;
+    padding: var(--space-1);
+    border-left: 2px solid var(--color-border-strong);
+}
+
+.user-stats__cell:first-child{
+    border-left: none;
+}
+
+.user-stats__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    text-align: start;
+    transition: var(--transition-base);
+}
+
+.user-stats__item:hover {
+    color: var(--color-primary);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.user-stats__count {
+    font-family: var(--font-display);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    margin: 0;
+}
+
+.user-stats__title {
+    color: var(--color-text-muted);
+    font-size: var(--fs-xs);
+}

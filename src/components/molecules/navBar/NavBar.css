@@ -1,0 +1,58 @@
+/*NavBar.css*/
+.nav-bar {
+    position: sticky;
+    top: 0;
+    background: var(--color-surface);
+    z-index: var(--z-sticky);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    max-width: var(--max-width-app);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.nav-bar__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+
+
+.nav-bar__search {
+    display: flex;
+}
+
+.nav-bar__links {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.nav-bar__link {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--fs-sm);
+    color: var(--color-text-muted);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    transition: var(--transition-base);
+}
+
+.nav-bar__link:hover {
+    background: var(--color-secondary);
+}
+
+.nav-bar__link--active {
+    color: var(--color-primary);
+    font-weight: var(--fw-medium);
+}
+
+@media (max-width: 1023px) {
+
+    .nav-bar__links,
+    .nav-bar__search {
+        display: none;
+    }
+}

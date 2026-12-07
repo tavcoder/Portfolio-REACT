@@ -1,0 +1,116 @@
+/*Avatar.css*/
+.avatar {
+    position: relative;
+    width: var(--avatar-size, var(--avatar-size-sm));
+    height: var(--avatar-size, var(--avatar-size-sm));
+    border-radius: var(--radius-full);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    isolation: isolate;
+}
+
+.avatar__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+
+.avatar--sm {
+    --avatar-size: var(--avatar-size-sm);
+    font-size: var(--fs-xs);
+}
+
+.avatar--md {
+    --avatar-size: var(--avatar-size-md);
+    font-size: var(--fs-sm);
+}
+
+.avatar--lg {
+    --avatar-size: var(--avatar-size-lg);
+    font-size: var(--fs-base);
+}
+
+.avatar--xl {
+    --avatar-size: var(--avatar-size-xl);
+    font-size: var(--fs-base);
+}
+
+.avatar--no-story {
+    border: 2px solid var(--border-avatar);
+}
+
+.avatar--story-seen {
+    border: 2px solid var(--color-border);
+}
+
+.avatar--story-unseen::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: var(--radius-full);
+    background: var(--border-gradient-avatar);
+    z-index: -1;
+}
+
+.avatar--rose {
+    color: var(--color-text-avatar-rose);
+    background-color: var(--color-avatar-rose);
+}
+
+.avatar--green {
+    color: var(--color-text-avatar-green);
+    background-color: var(--color-avatar-green);
+}
+
+.avatar--blue {
+    color: var(--color-text-avatar-blue);
+    background-color: var(--color-avatar-blue);
+}
+
+.avatar--yellow {
+    color: var(--color-text-avatar-yellow);
+    background-color: var(--color-avatar-yellow);
+}
+
+.avatar__online {
+    position: absolute;
+    bottom: -0.2rem;
+    right: -0.2rem;
+    background-color: var(--color-online);
+    border: 2px solid var(--white);
+    border-radius: var(--radius-full);
+}
+
+.avatar__online--sm {
+    width: var(--space-3);
+    height: var(--space-3);
+}
+
+.avatar__online--md {
+    width: var(--space-3);
+    height: var(--space-3);
+}
+
+.avatar__online--lg {
+    width: var(--space-3);
+    height: var(--space-3);
+    bottom: 0;
+    right: 0;
+}
+
+.avatar__online--xl {
+    width: var(--space-4);
+    height: var(--space-4);
+    bottom: 0;
+    right: 0;
+}
+
+.avatar__badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
