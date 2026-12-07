@@ -2,18 +2,14 @@
 import { Suspense, lazy } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router'
 import { LoadingFallback } from './components/ui/feedback/LoadingFallback.jsx'
-import { UserAuthProvider } from './context/UserAuthContext.jsx'
-import { ProtectedRoute } from './components/routing/ProtectedRoute.jsx'
-import { LoginPage } from './pages/authPage/LoginPage.jsx'
-import { RegisterPage } from './pages/authPage/RegisterPage.jsx'
 import { Layout } from './components/routing/Layout.jsx'
 import './App.css'
 
 // Lazy load de páginas que usan Layout
-const FeedPage = lazy(() => import('./pages/feedPage/FeedPage.jsx'));
-const TimelinePage = lazy(() => import('./pages/timelinePage/TimelinePage.jsx'));
-const PeoplePage = lazy(() => import('./pages/peoplePage/PeoplePage.jsx'));
-const MyProfilePage = lazy(() => import('./pages/myProfilePage/MyProfilePage.jsx'));
+const HomePage = lazy(() => import('./pages/homePage/HomePage.jsx'));
+const AboutPage = lazy(() => import('./pages/aboutPage/AboutPage.jsx'));
+const ProjectsPage = lazy(() => import('./pages/projectsPage/ProjectsPage.jsx'));
+const StudiesPage = lazy(() => import('./pages/studiesPage/StudiesPage.jsx'));
 const ComingSoonPage = lazy(() => import('./pages/ComingSoonPage.jsx'));
 
 
@@ -22,29 +18,18 @@ function App() {
 
   return (
     <BrowserRouter>
-      <UserAuthProvider>
-        <Suspense fallback={<LoadingFallback />}>
-          <Routes>
-            {/* Rutas SIN layout (públicas) */}
-            <Route path="/register" element={<RegisterPage />} />
-            <Route path="/" element={<LoginPage />} />
-            {/* Rutas CON layout (privadas) */}
-            <Route element={<ProtectedRoute />} >
-              <Route element={<Layout />}>
-                <Route path="/profile" element={<MyProfilePage />} />
-                <Route path="/feed" element={<FeedPage />} />
-                <Route path="/timeline" element={<TimelinePage />} />
-                <Route path="/timeline/:userId" element={<TimelinePage />} />
-                <Route path="/people/:type" element={<PeoplePage />} />
-                <Route path="/people/:type/:userId" element={<PeoplePage />} />
-                <Route path="/notifications" element={<ComingSoonPage feature="Notifications" />} />
-                <Route path="/settings" element={<ComingSoonPage feature="Settings" />} />
-              </Route>
-            </Route>
-            <Route path="*" element={<p>404-Page Not Found</p>} />
-          </Routes>
-        </Suspense>
-      </UserAuthProvider>
+      <Suspense fallback={<LoadingFallback />}>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route path="/home" element={<HomePage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/studies" element={<StudiesPage />} />
+            <Route path="/settings" element={<ComingSoonPage feature="Settings" />} />
+          </Route>
+          <Route path="*" element={<p>404-Page Not Found</p>} />
+        </Routes>
+      </Suspense>
     </BrowserRouter>
   )
 }
