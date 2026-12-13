@@ -7,7 +7,7 @@ export function SocialLinks({ className = '' }) {
         <nav className={`social-links ${className}`.trim()} aria-label="Redes sociales">
             
             <Link
-                to="https://linkedin.com"
+                to="https://www.linkedin.com/in/taniaarteagavillalona"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
@@ -15,7 +15,7 @@ export function SocialLinks({ className = '' }) {
                 <FaLinkedin aria-hidden="true" />
             </Link>
             <Link
-                to="https://github.com"
+                to="https://github.com/tavcoder/Portfolio-REACT"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
