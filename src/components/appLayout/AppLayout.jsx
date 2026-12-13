@@ -5,7 +5,7 @@ import { ErrorFallback } from "../ui/feedback/ErrorFallback.jsx"
 import { ConnectionBanner } from "../ui/feedback/ConnectionBanner.jsx"
 import { PageFooter } from "./footer/PageFooter.jsx"
 import { NavBar } from "./navBar/NavBar.jsx"
-import { SideBar } from "./sideBar/SideBar.jsx"
+import { Sidebar } from "./sidebar/Sidebar.jsx"
 import './AppLayout.css'
 
 
@@ -17,7 +17,7 @@ export function AppLayout() {
             <NavBar />
             <ConnectionBanner />
             <div className="layout__body">
-                <SideBar />
+                <Sidebar  />
                 <main className="layout__main">
                     <ErrorBoundary FallbackComponent={ErrorFallback} resetKeys={[pathname]}>
                         <Outlet />
