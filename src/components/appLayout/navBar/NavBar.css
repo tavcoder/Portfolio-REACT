@@ -1,0 +1,14 @@
+/*navbar.css*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) var(--space-8);
+}
+
+@media (min-width: 1024px) {
+    .navbar {
+        display: none;
+    }
+}

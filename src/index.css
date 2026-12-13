@@ -1,69 +1,77 @@
 /*index.css*/
 
 /* ========================================
-   FONTS
-   ======================================== */
-
-@font-face {
-  font-family: 'DM Sans';
-  src: url('/fonts/DM_Sans/DMSans-VariableFont.ttf') format('truetype');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'DM Sans';
-  src: url('/fonts/DM_Sans/DMSans-Italic-VariableFont.ttf') format('truetype');
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Playfair Display';
-  src: url('/fonts/Playfair_Display/PlayfairDisplay-VariableFont.ttf') format('truetype');
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* ========================================
    BASE TOKENS (Primitive)
    ======================================== */
 
 :root {
-  /* Colors */
-  --rose: #F2708A;
-  --rose-light: #FDE8ED;
-  --rose-soft: #FAD4DC;
-  --rose-dark: #C0455E;
-  --lavender: #E8E4F8;
-  --lavender-mid: #C9C0F0;
-  --lavender-deep: #7C6FD4;
-  --yellow: #FAEEDA;
-  --yellow-mid: #cfcd4e;
-  --yellow-deep: #854F0B;
-  --green: #D1F5EC;
-  --green-mid: #4ECFA8;
-  --green-deep: #0F6E56;
-  --blue: #E6F1FB;
-  --blue-mid: #4e4ecf;
-  --blue-deep: #185FA5;
-  --cream: #FDF8F5;
-  --blush: #FFF0F3;
+
+  /* Surface (base neumórfica) */
+  --surface: #E0E5EC;
+  /* primary-bg */
+  --cream: #EBE6E2;
+  /* menu-link-active-bg */
   --white: #FFFFFF;
-  --gray: #6B5D68;
-  --gray-light: #A898A4;
-  --gray-dark: #1A1520;
+  /* white-shadow, luz de las sombras */
+  --white-soft: #FFFDFD;
+  /* text-color2 */
+
+  /* Lavender */
+  --lavender: #CFCAEA;
+  /* secundary-bg, highlight-color */
+  --lavender-mid: #BEB1FB;
+  /* background-gradient-secondary */
+  --lavender-deep: #6F57E9;
+  /* highlight-color2 */
+  --lavender-dark: #5E4AC7;
+  /* accent-color2 */
+
+  /* Blue */
+  --blue-light: #B3CCFF;
+  /* neon-light: hsl(220 100% 85%) */
+  --blue-neon: #80AAFF;
+  /* neon-light: hsl(220 100% 75%) */
+  --blue-bright: #3377FF;
+  /* neon-light: hsl(220 100% 60%) */
+  --blue-shadow: #5F9DE7;
+  /* rgb(95 157 231), sombra de botones y cards */
+  --blue-mid: #7E97B8;
+  /* accent-color */
+  --blue-deep: #516D91;
+  /* text-color3 */
+
+  /* Gray */
+  --gray-50: #F5F5F5;
+  /* radial-gradient */
+  --gray-100: #E8E8E8;
+  /* icon-circle-bg */
+  --gray-150: #E6E6E6;
+  /* radial-gradient */
+  --gray-200: #D0D0D0;
+  /* radial-gradient */
+  --gray-300: #C5C5C5;
+  /* icon-circle-shadow-light */
+  --gray-shadow-light: #C1C6CE;
+  /* shadow-light, switch-slider, box-shadow-press */
+  --gray-shadow-mid: #B8BCC2;
+  /* box-shadow-main */
+  --gray-shadow-dark: #9DA1A7;
+  /* shadow-dark, box-shadow-inset-box */
+  --gray-slate: #818694;
+  /* radial-gradient2 (en el original lleva alfa E6) */
+  --gray-dark: #333333;
+  /* text-color */
+
+  --black: #000000;
+  /* solo con alfa, en box-shadow-inset */
+
 
   /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(26, 21, 32, 0.05);
-  --shadow-md: 0 4px 12px rgba(26, 21, 32, 0.08);
-
+  --boxshadow-1: 8px 8px 16px #b8bcc2, -8px -8px 16px #ffffff;
+  --boxshadow-2: rgb(193, 198, 206) 2px 2px 2px inset, rgb(255, 255, 255) -2px -2px 5px inset, rgb(193, 198, 206) 0.5px 0.5px 5px inset, rgb(255, 255, 255) -0.5px -0.5px 3px inset;
+  --boxshadow-3: -10px -10px 30px rgba(255, 255, 255, 0.9), 10px 10px 30px rgba(157, 161, 167, 0.4), inset -10px -10px 30px rgba(157, 161, 167, 0.25), inset 10px 10px 30px rgba(255, 255, 255, 0.9);
+  --boxshadow-4: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
   /* Borders */
-  --border: rgba(194, 160, 172, 0.2);
-  --border-strong: rgba(194, 160, 172, 0.35);
 
   /* Spacing */
   --space-1: 0.25rem;
@@ -89,8 +97,6 @@
   --radius-full: 9999px;
 
   /* Typography */
-  --font-body: 'DM Sans', sans-serif;
-  --font-display: 'Playfair Display', serif;
   --fs-xs: 0.75rem;
   --fs-sm: 0.875rem;
   --fs-base: 1rem;
@@ -100,10 +106,14 @@
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
+  --ls-wide: 0.03em;
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
 
   /* Z-index */
   --z-base: 0;
-  --z-bottom-nav: 1 --z-dropdown: 10;
+  --z-bottom-nav: 1;
+  --z-dropdown: 10;
   --z-sticky: 20;
   --z-modal: 30;
   --z-toast: 40;
@@ -111,11 +121,12 @@
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
+  --transition-slow: 300ms ease;
 
   /* Layout */
   --min-width-dropdown: 180px;
   --min-width-sidebar: 200px;
-  --max-width-sidebar: 280px;
+  --max-width-sidebar: 250px;
   --max-width-feed: 680px;
   /* Derivado: feed + 2 sidebars + 2 gaps, para que los tres máximos quepan a la vez */
   --max-width-app: calc(var(--max-width-feed) + 2 * var(--max-width-sidebar) + 2 * var(--space-5));
@@ -135,34 +146,18 @@
      ======================================== */
 
   /* Primary */
-  --color-primary: var(--rose);
+  --color-primary: var(--lavender-dark);
   --color-primary-hover: var(--rose-dark);
   --color-secondary: var(--rose-light);
   --color-secondary-hover: var(--rose-soft);
-  --color-gradient-primary: linear-gradient(135deg, var(--rose), var(--rose-dark));
 
   /* Background */
   --color-background: var(--cream);
-  --color-background-alt: var(--blush);
   --color-skeleton-bg: var(--rose-light);
   --color-skeleton-highlight: var(--white);
 
   /* Surface */
   --color-surface: var(--white);
-  --color-surface-hover: var(--rose-light);
-
-  /* Border */
-  --color-border: var(--border);
-  --color-border-strong: var(--border-strong);
-  --color-border-white: var(--white);
-
-  /* Avatar */
-  --color-avatar-green: var(--green);
-  --color-avatar-blue: var(--blue);
-  --color-avatar-yellow: var(--yellow);
-  --color-avatar-rose: var(--rose-soft);
-  --border-avatar: var(--rose-soft);
-  --border-gradient-avatar: linear-gradient(135deg, var(--lavender-deep), var(--rose-dark));
 
   /* Status */
   --color-online: var(--green-mid);
@@ -173,8 +168,8 @@
 
 
   /* Text */
-  --color-text-primary: var(--gray-dark);
-  --color-text-secondary: var(--gray);
+  --color-text-primary: var(--color-primary);
+  --color-text-secondary: var(--blue-mid);
   --color-text-muted: var(--gray-light);
   --color-text-on-primary: var(--white);
   --color-text-on-secondary: var(--rose-dark);
@@ -185,6 +180,11 @@
 
   --color-highlight: var(--lavender-mid);
   --color-text-highlight: var(--gray-dark);
+
+  --box-shadow-elevate: var(--boxshadow-1);
+  --box-shadow-press: var(--boxshadow-2);
+  --box-shadow-inset: var(--boxshadow-3);
+  --box-shadow-hover: var(--boxshadow-4);
 }
 
 
@@ -210,20 +210,18 @@ body {
 
 .layout {
   width: 100%;
-  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: var(--max-width-app);
+  margin-inline: auto;
+  padding-block: 5vh;
   display: flex;
   flex-direction: column;
-  overflow-x: clip;
 }
 
 /* Layout controla solo la estructura de columnas */
 .layout__main {
   flex: 1;
   min-width: 0;
-}
-
-.sidebar {
-  display: none;
 }
 
 /* ========================================
