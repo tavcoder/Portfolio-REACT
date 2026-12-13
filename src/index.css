@@ -67,7 +67,10 @@
 
 
   /* Shadows */
-
+  --boxshadow-1: 8px 8px 16px #b8bcc2, -8px -8px 16px #ffffff;
+  --boxshadow-2: rgb(193, 198, 206) 2px 2px 2px inset, rgb(255, 255, 255) -2px -2px 5px inset, rgb(193, 198, 206) 0.5px 0.5px 5px inset, rgb(255, 255, 255) -0.5px -0.5px 3px inset;
+  --boxshadow-3: -10px -10px 30px rgba(255, 255, 255, 0.9), 10px 10px 30px rgba(157, 161, 167, 0.4), inset -10px -10px 30px rgba(157, 161, 167, 0.25), inset 10px 10px 30px rgba(255, 255, 255, 0.9);
+  --boxshadow-4: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
   /* Borders */
 
   /* Spacing */
@@ -103,6 +106,9 @@
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
+  --ls-wide: 0.03em;
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
 
   /* Z-index */
   --z-base: 0;
@@ -115,11 +121,12 @@
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
+  --transition-slow: 300ms ease;
 
   /* Layout */
   --min-width-dropdown: 180px;
   --min-width-sidebar: 200px;
-  --max-width-sidebar: 280px;
+  --max-width-sidebar: 250px;
   --max-width-feed: 680px;
   /* Derivado: feed + 2 sidebars + 2 gaps, para que los tres máximos quepan a la vez */
   --max-width-app: calc(var(--max-width-feed) + 2 * var(--max-width-sidebar) + 2 * var(--space-5));
@@ -161,8 +168,8 @@
 
 
   /* Text */
-  --color-text-primary: var(--gray-dark);
-  --color-text-secondary: var(--gray);
+  --color-text-primary: var(--color-primary);
+  --color-text-secondary: var(--blue-mid);
   --color-text-muted: var(--gray-light);
   --color-text-on-primary: var(--white);
   --color-text-on-secondary: var(--rose-dark);
@@ -173,6 +180,11 @@
 
   --color-highlight: var(--lavender-mid);
   --color-text-highlight: var(--gray-dark);
+
+  --box-shadow-elevate: var(--boxshadow-1);
+  --box-shadow-press: var(--boxshadow-2);
+  --box-shadow-inset: var(--boxshadow-3);
+  --box-shadow-hover: var(--boxshadow-4);
 }
 
 
@@ -198,20 +210,18 @@ body {
 
 .layout {
   width: 100%;
-  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: var(--max-width-app);
+  margin-inline: auto;
+  padding-block: 5vh;
   display: flex;
   flex-direction: column;
-  overflow-x: clip;
 }
 
 /* Layout controla solo la estructura de columnas */
 .layout__main {
   flex: 1;
   min-width: 0;
-}
-
-.sidebar {
-  display: none;
 }
 
 /* ========================================

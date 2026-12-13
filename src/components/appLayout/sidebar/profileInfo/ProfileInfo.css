@@ -1,0 +1,16 @@
+/*ProfileInfo.css*/
+.profile-info{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: end;
+    justify-content: center;
+    margin-bottom: var(--space-8);
+}
+
+.profile-info__name{
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-1);
+}

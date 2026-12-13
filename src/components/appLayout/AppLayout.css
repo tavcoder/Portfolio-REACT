@@ -1,3 +1,10 @@
+.layout {
+    margin: 5vh auto;
+    width: 85%;
+    padding-bottom: var(--space-5);
+
+}
+
 .layout__body {
     display: block;
     flex: 1;
