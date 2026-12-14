@@ -3,6 +3,7 @@
 /* ========================================
    BASE TOKENS (Primitive)
    ======================================== */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Inter:wght@400;500&display=swap');
 
 :root {
 
@@ -35,6 +36,7 @@
   /* neon-light: hsl(220 100% 60%) */
   --blue-shadow: #5F9DE7;
   /* rgb(95 157 231), sombra de botones y cards */
+  --blue-soft: #e0e8ef;
   --blue-mid: #7E97B8;
   /* accent-color */
   --blue-deep: #516D91;
@@ -97,16 +99,36 @@
   --radius-full: 9999px;
 
   /* Typography */
+
+  /* Font sizes */
   --fs-xs: 0.75rem;
   --fs-sm: 0.875rem;
-  --fs-base: 1rem;
-  --fs-md: 1.125rem;
-  --fs-lg: 1.25rem;
-  --fs-xl: 1.5rem;
+  --fs-base: 1.125rem;
+  --fs-md: 1.25rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 3rem;
+  --fs-3xl: 4rem;
+
+  /* Font weights */
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
+
+  /* Line heights */
+  --lh-tight: 1.1;
+  --lh-heading: 1.2;
+  --lh-subheading: 1.3;
+  --lh-body: 1.75;
+
+  /* Letter spacing */
+  --ls-tight: -0.02em;
+  --ls-heading: -0.01em;
+  --ls-normal: 0;
+  --ls-body: 0.01em;
   --ls-wide: 0.03em;
+
+  /* Font families */
   --font-display: 'Poppins', sans-serif;
   --font-body: 'Inter', sans-serif;
 
@@ -147,14 +169,18 @@
 
   /* Primary */
   --color-primary: var(--lavender-dark);
-  --color-primary-hover: var(--rose-dark);
-  --color-secondary: var(--rose-light);
+  --color-primary-hover: var(--lavender-deep);
+  --color-secondary: var(--blue-soft);
   --color-secondary-hover: var(--rose-soft);
 
   /* Background */
   --color-background: var(--cream);
   --color-skeleton-bg: var(--rose-light);
   --color-skeleton-highlight: var(--white);
+
+  /*Border*/
+  --color-border: var(--cream);
+  --color-border-light: var(--white-soft);
 
   /* Surface */
   --color-surface: var(--white);
@@ -169,14 +195,10 @@
 
   /* Text */
   --color-text-primary: var(--color-primary);
-  --color-text-secondary: var(--blue-mid);
+  --color-text-secondary: var(--gray-dark);
   --color-text-muted: var(--gray-light);
   --color-text-on-primary: var(--white);
-  --color-text-on-secondary: var(--rose-dark);
-  --color-text-avatar-green: var(--green-deep);
-  --color-text-avatar-blue: var(--blue-deep);
-  --color-text-avatar-yellow: var(--yellow-deep);
-  --color-text-avatar-rose: var(--rose-dark);
+  --color-text-on-secondary: var(--blue-mid);
 
   --color-highlight: var(--lavender-mid);
   --color-text-highlight: var(--gray-dark);
@@ -275,6 +297,37 @@ body {
   padding: var(--space-5);
 }
 
+/* Section titles */
+h1 {
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+
+h2 {
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-heading);
+}
+
+h3 {
+  font-size: var(--fs-xl);
+  line-height: var(--lh-subheading);
+  letter-spacing: var(--ls-normal);
+}
+
+body,
+p {
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-body);
+}
+
+/* Small text */
+small {
+  font-size: var(--fs-sm);
+}
+
 img,
 video {
   max-width: 100%;
@@ -306,7 +359,6 @@ a {
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  /*TODO: en versión desktop tiene que ser diferente?*/
   min-width: 44px;
   flex-shrink: 0;
 }

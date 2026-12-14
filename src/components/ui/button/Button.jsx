@@ -7,24 +7,23 @@ import './Button.css'
  * @param {React.ReactNode} props.children
  * @param {() => void} [props.onClick]
  * @param {'button' | 'submit' | 'reset'} [props.type]
- * @param {'primary' | 'secondary' | 'ghost'} [props.variant]
+ * @param {'primary' | 'secondary' } [props.variant]
  * @param {boolean} [props.disabled]
  * @param {string} [props.ariaLabel]
  * @param {string} [props.className]
  */
 export const Button = forwardRef(function Button(
-    { children, onClick, type = "button", variant = "primary", disabled = false, ariaLabel, className = '' },
+    { children, onClick, type = "button", variant = "primary", ariaLabel, className = '' },
     ref
 ) {
-    const classes = ['btn', `btn--${variant}`, className].filter(Boolean).join(' ')
+    const classes = ['btn-reset', 'btn', `btn--${variant}`, className].filter(Boolean).join(' ')
 
-    return (    
+    return (
         <button
             ref={ref}
             className={classes}
             type={type}
             onClick={onClick}
-            disabled={disabled}
             aria-label={ariaLabel}
         >
             {children}

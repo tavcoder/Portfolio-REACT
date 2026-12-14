@@ -18,14 +18,14 @@
     font-size: var(--fs-sm);
     font-weight: var(--fw-medium);
     letter-spacing: var(--ls-wide);
-    color: var(--color-text-secondary);
+    color: var(--color-text-on-secondary);
     background-color: var(--color-background);
-    border: 0.05rem solid var(--color-background);
+    border: 0.05rem solid var(--color-border);
     border-radius: var(--radius-sm);
 }
 
 .nav-menu__link--vertical {
-    font-size: var(--fs-lg);
+    font-size: var(--fs-sm);
     box-shadow: var(--box-shadow-inset);
 }
 

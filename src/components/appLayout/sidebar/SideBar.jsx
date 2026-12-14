@@ -7,7 +7,7 @@ import './Sidebar.css'
 export function Sidebar() {
     return (
         <aside className="sidebar">
-            <Avatar avatarSize='sm' />
+            <Avatar avatarSize='xl' />
             <ProfileInfo />
             <NavMenu orientation="vertical" />
         </aside>
