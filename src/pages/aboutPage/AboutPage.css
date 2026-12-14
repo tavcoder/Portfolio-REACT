@@ -1,0 +1,42 @@
+.about-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    padding: var(--space-2);
+    background-color: var(--primary-bg);
+}
+
+.about-page__description{
+    margin-top: var(--space-4);
+    font-size: var(--fs-md);
+    color: var(--color-text-secondary);
+}
+
+.about-page__stack {
+    min-width: 40%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+.about-page__subtitle {
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-2);
+}
+
+.about-page__chips-list {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+}
+
+@media (min-width: 1024px) {
+    .about-page {
+        flex-direction: row;
+    }
+}

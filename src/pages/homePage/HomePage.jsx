@@ -1,5 +1,5 @@
 /*HomePage.jsx*/
-import { ButtonLink } from './buttonLink/ButtonLink.jsx';
+import { ButtonLink } from '../../components/ui/buttonLink/ButtonLink.jsx';
 import './HomePage.css'
 
 export default function HomePage() {

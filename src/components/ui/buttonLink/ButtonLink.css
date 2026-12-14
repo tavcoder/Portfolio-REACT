@@ -27,6 +27,11 @@
     background-color: var(--color-secondary);
 }
 
+.button-link--ghost {
+    color: var(--color-text-on-secondary);
+    box-shadow: none;
+}
+
 @media (hover: hover) {
 
     .button-link--secondary:hover,
@@ -43,5 +48,11 @@
 
     .button-link--secondary:hover {
         background-color: var(--color-secondary-hover);
+    }
+
+    .button-link--ghost:hover {
+        transform: scale(1.05);
+        color: var(--color-primary);
+        cursor: pointer;
     }
 }

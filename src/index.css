@@ -67,12 +67,11 @@
   --black: #000000;
   /* solo con alfa, en box-shadow-inset */
 
-
   /* Shadows */
-  --boxshadow-1: 8px 8px 16px #b8bcc2, -8px -8px 16px #ffffff;
+  --boxshadow-1: 8px 8px 16px var(--lavender), -8px -8px 16px var(--white);
   --boxshadow-2: rgb(193, 198, 206) 2px 2px 2px inset, rgb(255, 255, 255) -2px -2px 5px inset, rgb(193, 198, 206) 0.5px 0.5px 5px inset, rgb(255, 255, 255) -0.5px -0.5px 3px inset;
   --boxshadow-3: -10px -10px 30px rgba(255, 255, 255, 0.9), 10px 10px 30px rgba(157, 161, 167, 0.4), inset -10px -10px 30px rgba(157, 161, 167, 0.25), inset 10px 10px 30px rgba(255, 255, 255, 0.9);
-  --boxshadow-4: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
+  --boxshadow-4: -2px -1px 8px 0px var(--white), 2px 1px 8px 0px var(--lavender);
   /* Borders */
 
   /* Spacing */
@@ -175,6 +174,7 @@
 
   /* Background */
   --color-background: var(--cream);
+  --color-background-secondary: var(--gray-100);
   --color-skeleton-bg: var(--rose-light);
   --color-skeleton-highlight: var(--white);
 
@@ -224,7 +224,6 @@
 body {
   font-family: var(--font-body);
   font-size: var(--fs-base);
-  color: var(--color-text-primary);
   background-color: var(--color-background);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -302,12 +301,14 @@ h1 {
   font-size: var(--fs-3xl);
   line-height: var(--lh-tight);
   letter-spacing: var(--ls-tight);
+  color: var(--color-text-primary);
 }
 
 h2 {
   font-size: var(--fs-2xl);
   line-height: var(--lh-heading);
   letter-spacing: var(--ls-heading);
+  color: var(--color-text-primary);
 }
 
 h3 {
