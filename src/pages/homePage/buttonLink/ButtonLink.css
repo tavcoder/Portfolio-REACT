@@ -27,20 +27,21 @@
     background-color: var(--color-secondary);
 }
 
-
-
 @media (hover: hover) {
 
     .button-link--secondary:hover,
     .button-link--primary:hover {
-        background-color: var(--color-secondary-hover);
         box-shadow: var(--box-shadow-hover);
-        border: 2px solid var(--color-border-light);
+        border-color: var(--color-border-light);
         transform: translateY(-1px);
         cursor: pointer;
     }
 
     .button-link--primary:hover {
         background-color: var(--color-primary-hover);
+    }
+
+    .button-link--secondary:hover {
+        background-color: var(--color-secondary-hover);
     }
 }
