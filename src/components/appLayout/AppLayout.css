@@ -12,6 +12,7 @@
 
 .layout__main {
     min-width: 0;
+    overflow: auto;
 }
 
 @media (min-width: 1024px) {
@@ -23,6 +24,6 @@
 
     .layout__main {
         flex: 1;
-        padding-bottom: 0;
+        max-height: 85dvh;
     }
 }

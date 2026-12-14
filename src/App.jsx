@@ -26,7 +26,7 @@ function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/projects" element={<ProjectsPage />} />
             <Route path="/studies" element={<StudiesPage />} />
-            <Route path="/settings" element={<ComingSoonPage feature="Settings" />} />
+            <Route path="/proyectos/comparador-averias" element={<ComingSoonPage feature="Settings" />} />
           </Route>
           <Route path="*" element={<p>404-Page Not Found</p>} />
         </Routes>
